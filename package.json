@@ -1,0 +1,32 @@
+{
+  "name": "ai-valuation-tracker",
+  "version": "1.0.0",
+  "description": "A modern web application that tracks the top 100 AI companies by valuation",
+  "main": "script.js",
+  "scripts": {
+    "start": "python server.py",
+    "dev": "python -m http.server 8000",
+    "scrape": "python scraper.py",
+    "install-deps": "pip install -r requirements.txt"
+  },
+  "keywords": [
+    "ai",
+    "artificial-intelligence",
+    "valuation",
+    "startups",
+    "funding",
+    "venture-capital",
+    "web-scraping",
+    "data-visualization"
+  ],
+  "author": "AI Company Tracker Team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/ai-valuation-tracker.git"
+  },
+  "homepage": "https://your-username.github.io/ai-valuation-tracker",
+  "bugs": {
+    "url": "https://github.com/your-username/ai-valuation-tracker/issues"
+  }
+}

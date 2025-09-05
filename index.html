@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 100 AI Companies by Valuation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <h1 class="title">
+                    <i class="fas fa-robot"></i>
+                    Top 100 AI Companies
+                </h1>
+                <p class="subtitle">Real-time valuations and funding rounds</p>
+                <div class="update-info">
+                    <span class="last-updated">Last updated: <span id="lastUpdated">Loading...</span></span>
+                    <button id="refreshBtn" class="refresh-btn">
+                        <i class="fas fa-sync-alt"></i>
+                        Refresh Data
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <div class="filters">
+            <div class="filter-group">
+                <label for="sortBy">Sort by:</label>
+                <select id="sortBy" class="filter-select">
+                    <option value="valuation">Valuation</option>
+                    <option value="name">Company Name</option>
+                    <option value="funding_round">Funding Round</option>
+                    <option value="industry">Industry</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <label for="fundingFilter">Funding Round:</label>
+                <select id="fundingFilter" class="filter-select">
+                    <option value="all">All Rounds</option>
+                    <option value="seed">Seed</option>
+                    <option value="series-a">Series A</option>
+                    <option value="series-b">Series B</option>
+                    <option value="series-c">Series C+</option>
+                    <option value="ipo">IPO/Public</option>
+                </select>
+            </div>
+            <div class="filter-group">
+                <input type="text" id="searchInput" placeholder="Search companies..." class="search-input">
+            </div>
+        </div>
+
+        <div class="loading-spinner" id="loadingSpinner">
+            <div class="spinner"></div>
+            <p>Loading AI companies data...</p>
+        </div>
+
+        <div class="companies-grid" id="companiesGrid">
+            <!-- Company cards will be dynamically inserted here -->
+        </div>
+
+        <div class="error-message" id="errorMessage" style="display: none;">
+            <i class="fas fa-exclamation-triangle"></i>
+            <p>Unable to load data. Please try refreshing the page.</p>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 AI Company Tracker. Data sourced from public reports and filings.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
